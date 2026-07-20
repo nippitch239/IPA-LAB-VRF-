@@ -12,7 +12,7 @@ PRIVATE_KEY = os.path.abspath(r".\secret\private")
 
 # Define network placeholders
 MGMT_SUBNET = "172.31.120.0 0.0.0.15" 
-LAB306_SUBNET = "10.3.6.0 0.0.0.255" 
+LAB306_SUBNET = "10.30.6.0 0.0.1.255" 
 OSPF_DATA_NET = "10.101.0.0 0.0.0.255" #area 0
 
 # --- CONFIGU ACLs ---
